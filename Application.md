@@ -1,0 +1,1 @@
+The Application object contains everything we need to know about the application before a request is received.
